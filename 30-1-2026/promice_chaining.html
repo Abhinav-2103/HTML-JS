@@ -1,0 +1,15 @@
+<script>  
+let promise_variable = new Promise((resolve, reject) => {  
+resolve("Promise chaining");  
+});  
+promise_variable  
+.then( function (resultInfo1){  
+console.log(resultInfo1);  
+return new Promise((resolve,reject) =>{  
+resolve("Hello Promise");  
+})  
+})  
+.then((resultInfo2) => {  
+console.log(resultInfo2);  
+});  
+</script>

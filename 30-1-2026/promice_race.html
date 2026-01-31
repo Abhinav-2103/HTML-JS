@@ -1,0 +1,13 @@
+<h1 id ='data'> 
+<script> 
+
+const pr1 = new Promise((resolve, reject) => {  
+setTimeout(resolve, 700, "first promise");  
+});  
+const pr2 = new Promise((resolve, reject) => {  
+setTimeout(resolve, 1000, "second promise");  
+});  
+Promise.race([pr1, pr2]).then((value) => {  
+document.getElementById('data').innerHTML = value;  
+});  
+</script>

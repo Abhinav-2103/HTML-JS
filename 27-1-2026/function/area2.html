@@ -1,0 +1,13 @@
+<script type="text/javascript">
+    function printvalue(){
+        var s1=document.form1.num1.value;
+        var s2=document.form1.num2.value;
+        var s3=s1*s2
+        document.write("The area is: "+s3)
+    }
+</script>
+<form name="form1">
+    Enter Fnum:<input type="number" name="num1"/>
+    Enter Lnum:<input type="number" name="num2"/>
+    <input type="button" onclick="printvalue()" value="print"/>
+</form>

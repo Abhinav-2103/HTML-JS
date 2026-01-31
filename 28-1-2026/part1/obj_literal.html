@@ -1,0 +1,27 @@
+<script>
+    //object literal
+   /* emp={id:199,name:"ankit",salary:5000}
+    console.log(emp.id);
+    console.log("\n");
+    console.log(emp.name);
+    console.log("\n");
+    console.log(emp.salary);*/
+
+    //object instance
+   /* var emp=new Object();
+    emp.id=199;
+    emp.name="Abhi";
+    emp.salary=5000000;
+    console.log(emp.id+" "+emp.name+" "+emp.salary)*/
+
+    //object constructor     
+    var id,name,salary;
+    function emp1(id,name,salary){
+        this.id=id;
+        this.name=name;
+        this.salary=salary;
+        }
+        e1=new emp1(101,"Aman",10000);
+        e2=new emp1(102,"Aryan",100000);
+    console.log(e1.id+" "+e1.name+" "+e1.salary); 
+</script>
